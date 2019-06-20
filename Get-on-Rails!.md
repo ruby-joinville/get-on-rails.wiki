@@ -1,4 +1,4 @@
-Welcome to the get-on-raOlá!
+Olá!
 
 Essa é a wiki do projeto GetOnRails, um aplicativo web educativo que explora o Framework Ruby on Rails.
 
