@@ -1,4 +1,7 @@
-##### Instale a gem sidekiq
+#### Setup
+Implemente o [Tutorial CRUD](https://github.com/ruby-joinville/get-on-rails/wiki/1---Tutorial-CRUD) e depois o [Tutorial API Discogs](https://github.com/ruby-joinville/get-on-rails/wiki/2---Tutorial-API-Discogs) ou comece esse tutorial a partir dessa [branch][].
+
+#### Instale a gem sidekiq
 
 no arquivo `Gemfile` adicione a seguinte linha à lista de gems gerais:
 
@@ -8,7 +11,7 @@ gem 'sidekiq'
 
 execute `bundle install`
 
-##### Monte e execute o sidekiq
+#### Monte e execute o sidekiq
 
 no arquivo `config/routes.rb` crie rotas para a interface do sidekiq da seguinte forma:
 
@@ -30,7 +33,7 @@ com o redis executando em segundo plano execute o sidekiq com `bundle exec sidek
 com o servidor rodando e um usuário conectado deve ser possível acessar a interface em `localhost:3000/sidekiq`
 
 
-##### Crie um worker para o sidekiq
+#### Crie um worker para o sidekiq
 
 crie a seguinte pasta: `app/workers` e nela insira um arquivo chamado `import_artist_worker.rb`
 
@@ -57,7 +60,7 @@ ImportArtistWorker.new.perform('Raul Seixas', User.first.id)
 
 a execução do teste `spec/workers/import_artist_worker_spec.rb` deve passar
 
-##### Modifique o controller de importações para utilizar o sidekiq
+#### Modifique o controller de importações para utilizar o sidekiq
 
 no arquivo `app/controllers/imports_controller.rb` modifique a ação `ìmport_artist` da seguinte forma:
 
