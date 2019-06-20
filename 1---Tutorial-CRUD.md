@@ -1,4 +1,5 @@
-## Tutorial CRUD Rails
+#### Setup
+Siga as instruções do README do projeto.
 
 #### Criação da tabela Releases no Banco de dados
 executar: `rails generate migration create_releases`
