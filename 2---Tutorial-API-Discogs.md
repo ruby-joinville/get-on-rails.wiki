@@ -1,3 +1,6 @@
+#### Setup
+Implemente o [Tutorial CRUD](https://github.com/ruby-joinville/get-on-rails/wiki/1---Tutorial-CRUD) ou comece esse tutorial a partir dessa [branch](https://github.com/ruby-joinville/get-on-rails/tree/crud-tutorial).
+
 #### Instalar gem discogs-wrapper
 
 abrir arquivo `Gemfile` e adicionar abaixo da linha `gem 'faker'` a seguinte linha:
