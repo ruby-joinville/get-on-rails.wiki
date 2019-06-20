@@ -1,4 +1,4 @@
-Olá!
+#### Olá!
 
 Essa é a wiki do projeto GetOnRails, um aplicativo web que explora algumas funcionalidades do Framework Ruby on Rails.
 
