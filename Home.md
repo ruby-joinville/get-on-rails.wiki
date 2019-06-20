@@ -1,6 +1,6 @@
 Olá!
 
-Essa é a wiki do projeto GetOnRails, um aplicativo web que busca introduzir o desenvolvedor no Framework Ruby on Rails.
+Essa é a wiki do projeto GetOnRails, um aplicativo web que explora algumas funcionalidades do Framework Ruby on Rails.
 
 O objetivo do projeto é fornecer um app template e alguns tutoriais que exploram as funcionalidades básicas do framework e do desenvolvimento web. Você pode seguir os tutoriais e ir executando os testes que já estão preparados para você.
 
