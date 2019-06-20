@@ -7,7 +7,12 @@ O objetivo do projeto é fornecer um app template e alguns tutoriais que explora
 Para que seja possível isso você deve seguir os tutoriais na ordem correta, ou começar um tutorial a partir de uma branch que já tem as implementações anteriores.
 
 Os tutoriais que possuímos no momento são:
-
-1 - Tutorial CRUD 2 - Tutorial API Discogs 3 - Tutorial Sidekiq
+<br /><br />
+[1 - Tutorial CRUD](https://github.com/ruby-joinville/get-on-rails/wiki/1---Tutorial-CRUD)
+<br />
+[2 - Tutorial API Discogs](https://github.com/ruby-joinville/get-on-rails/wiki/2---Tutorial-API-Discogs)
+<br />
+[3 - Tutorial Sidekiq](https://github.com/ruby-joinville/get-on-rails/wiki/3---Tutorial-Sidekiq)
+<br /><br />
 
 Bons estudos!
