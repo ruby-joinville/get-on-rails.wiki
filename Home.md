@@ -8,11 +8,11 @@ Para que seja possível isso você deve seguir os tutoriais na ordem correta, ou
 
 Os tutoriais que possuímos no momento são:
 <br /><br />
-[1 - Tutorial CRUD](https://github.com/ruby-joinville/get-on-rails/wiki/1---Tutorial-CRUD)
+[1 - Tutorial CRUD](https://github.com/ruby-joinville/get-on-rails/wiki/1---Tutorial-CRUD) - Criação, edição, deleção e amostragem de registros
 <br />
-[2 - Tutorial API Discogs](https://github.com/ruby-joinville/get-on-rails/wiki/2---Tutorial-API-Discogs)
+[2 - Tutorial API Discogs](https://github.com/ruby-joinville/get-on-rails/wiki/2---Tutorial-API-Discogs) - Requisições a uma API e integração com o banco de dados
 <br />
-[3 - Tutorial Sidekiq](https://github.com/ruby-joinville/get-on-rails/wiki/3---Tutorial-Sidekiq)
+[3 - Tutorial Sidekiq](https://github.com/ruby-joinville/get-on-rails/wiki/3---Tutorial-Sidekiq) - Requisições Assíncronas usando o Sidekiq
 <br /><br />
 
 Bons estudos!
