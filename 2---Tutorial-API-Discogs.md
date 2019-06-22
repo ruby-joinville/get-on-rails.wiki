@@ -1,5 +1,6 @@
 #### Setup
-Implemente o [Tutorial CRUD](https://github.com/ruby-joinville/get-on-rails/wiki/1---Tutorial-CRUD) ou comece esse tutorial a partir dessa [branch](https://github.com/ruby-joinville/get-on-rails/tree/crud-tutorial).
+Implemente o [Tutorial CRUD](https://github.com/ruby-joinville/get-on-rails/wiki/1---Tutorial-CRUD) ou comece esse tutorial a partir dessa [branch](https://github.com/ruby-joinville/get-on-rails/tree/crud-tutorial). Para esse tutorial vamos precisar executar os testes da pasta `tutorials/discogs_api_tutorial` somente com: `rspec spec/tutorials/discogs_api_tutorial/*`.
+
 
 #### Instalar gem discogs-wrapper
 
