@@ -1,6 +1,9 @@
 #### Setup
 Implemente o [Tutorial CRUD](https://github.com/ruby-joinville/get-on-rails/wiki/1---Tutorial-CRUD) e depois o [Tutorial API Discogs](https://github.com/ruby-joinville/get-on-rails/wiki/2---Tutorial-API-Discogs) ou comece esse tutorial a partir dessa [branch](https://github.com/ruby-joinville/get-on-rails/tree/discogs-api-tutorial).
 
+#### Testing
+Para esse tutorial execute `rspec spec/sidekiq-tutorial/*`
+
 #### Instale a gem sidekiq
 
 no arquivo `Gemfile` adicione a seguinte linha à lista de gems gerais:
