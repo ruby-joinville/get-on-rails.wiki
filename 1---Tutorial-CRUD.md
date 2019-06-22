@@ -1,5 +1,5 @@
 #### Setup
-Siga as instruções do README do projeto.
+Siga as instruções do README do projeto para executar a aplicação. Para esse tutorial vamos precisar executar os testes da pasta `tutorials/crud_tutorial` somente com: `rspec spec/tutorials/crud_tutorial/*`. 
 
 #### Criação da tabela Releases no Banco de dados
 executar: `rails generate migration create_releases`
