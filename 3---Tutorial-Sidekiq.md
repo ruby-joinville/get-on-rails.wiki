@@ -59,7 +59,7 @@ agora pelo console deve ser possível chamar o worker com:
 ImportArtistWorker.new.perform('Raul Seixas', User.first.id)
 ```
 
-a execução do teste `spec/workers/import_artist_worker_spec.rb` deve passar
+a execução do teste `spec/tutorials/sidekiq_tutorial/workers/import_artist_worker_spec.rb` deve passar
 
 #### Modifique o controller de importações para utilizar o sidekiq
 
