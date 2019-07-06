@@ -10,3 +10,8 @@ Você provavelmente tem uma versão antiga do container que deve ser removida, e
 
 ##### NameError: uninitialized constant <alguma-classe>
 Muitas vezes quando criamos novas pastas e arquivos precisamos renovar o conteúdo monitorado pelo spring. Basta sair do console e executar `spring stop`. E então entrar no console novamente para executar a tarefa desejada.
+
+#### Executando testes
+
+##### ActiveRecord::RecordInvalid: Validation failed: Email has already been taken
+Algumas vezes os dados de testes com os dados do banco de desenvolvimento se cruzam e podem gerar inconsistências. Então, para os testes passarem é preciso acessar o concole para limpar o banco de desenvolvimento destruindo os objetos que lá existirem, por exemplo com: `User.destroy_all`.
