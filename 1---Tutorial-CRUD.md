@@ -48,7 +48,7 @@ FactoryBot.define do
 end
 ```
 
-executar `rspec spec/models/*`
+executar `rspec spec/tutorials/crud_tutorial/models/*`
 todos os testes devem passar.
 
 acessar o console com `rails console`
@@ -114,7 +114,7 @@ no arquivo `app/controllers/releases_controller.rb` modificar a ação `index` p
     @releases = @artist.releases
   end
 ```
-executar `rspec spec/controllers/releases_controller_spec.rb`.
+executar `rspec spec/tutorials/crud_tutorial/controllers/releases_controller_spec.rb`.
 um dos testes deve passar.
 
 executar `rails server`
@@ -145,7 +145,7 @@ nesse arquivo inserir o seguinte código:
   </div>
 </div>
 ```
-executar `rspec spec/controllers/releases_controller_spec.rb`.
+executar `rspec spec/tutorials/crud_tutorial/controllers/releases_controller_spec.rb`.
 dois dos testes devem passar.
 
 executar `rails server`
