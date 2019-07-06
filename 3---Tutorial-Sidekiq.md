@@ -63,7 +63,7 @@ a execução do teste `spec/tutorials/sidekiq_tutorial/workers/import_artist_wor
 
 #### Modifique o controller de importações para utilizar o sidekiq
 
-no arquivo `app/controllers/imports_controller.rb` modifique a ação `ìmport_artist` da seguinte forma:
+no arquivo `app/controllers/imports_controller.rb` modifique a ação `artist` da seguinte forma:
 
 ```ruby
 def artist
@@ -79,6 +79,6 @@ def artist
 end
 ```
 
-agora a execução do teste `spec/controllers/imports_controller_spec.rb` deve passar
+agora a execução do teste `spec/tutorials/sidekiq_tutorial/controllers/imports_controller_spec.rb` deve passar
 
 além disso, importar um artist agora deve ocorrer de maneira assíncrona.
