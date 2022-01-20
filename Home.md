@@ -15,7 +15,7 @@ Os tutoriais que possuímos no momento são:
 [3 - Tutorial Sidekiq](https://github.com/ruby-joinville/get-on-rails/wiki/3---Tutorial-Sidekiq) - Requisições Assíncronas usando o Sidekiq
 <br /><br />
 
-Ps: Se você quiser ver os três tutorias já implementados acesse essa [branch](https://github.com/ruby-joinville/get-on-rails/tree/sidekiq-tutorial)
+Ps: Se você quiser ver os três tutoriais já implementados acesse essa [branch](https://github.com/ruby-joinville/get-on-rails/tree/sidekiq-tutorial)
 <br /><br />
 
 
